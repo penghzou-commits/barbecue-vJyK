@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>🔥 烧烤店点餐系统</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body class="min-h-screen pb-20">
+    <!-- 装饰性背景 -->
+    <div class="bg-decor"></div>
+
+    <!-- 顶部导航 -->
+    <header class="app-header" id="app-header">
+        <div class="header-inner">
+            <div class="header-glow"></div>
+            <div class="flex items-center justify-center py-3 px-4 relative z-10">
+                <div class="flex items-center gap-2">
+                    <span class="header-logo">🔥</span>
+                    <div>
+                        <h1 style="font-size:17px;font-weight:800;letter-spacing:1px;line-height:1.2;">烧烤点餐</h1>
+                        <p style="font-size:9px;opacity:0.7;font-weight:400;letter-spacing:2px;">GRILL ORDERING</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 页面内容容器 -->
+    <main id="app-content" class="app-main">
+        <!-- 内容由JS动态渲染 -->
+    </main>
+
+    <!-- 底部Tab导航 -->
+    <nav class="bottom-nav" id="bottom-nav">
+        <div class="nav-inner">
+            <button class="tab-btn active" data-tab="order">
+                <div class="tab-icon-wrap">
+                    <i class="ri-restaurant-2-line"></i>
+                </div>
+                <span class="tab-label">点餐</span>
+            </button>
+            <button class="tab-btn" data-tab="orders">
+                <div class="tab-icon-wrap">
+                    <i class="ri-file-list-3-line"></i>
+                </div>
+                <span class="tab-label">订单</span>
+            </button>
+            <button class="tab-btn" data-tab="admin">
+                <div class="tab-icon-wrap">
+                    <i class="ri-settings-3-line"></i>
+                </div>
+                <span class="tab-label">管理</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 打印小票模板（隐藏） -->
+    <div id="print-area" class="print-only"></div>
+
+    <footer style="text-align:center;padding:16px 0 80px;font-size:12px;color:var(--text-muted);">
+        <p>由 <a href="https://with.woa.com/" style="color: #8A2BE2;" target="_blank">With</a> 通过自然语言生成</p>
+    </footer>
+
+    <script type="module" src="./main.js"></script>
+</body>
+</html>
